@@ -41,3 +41,24 @@ d3.select("circles")
 return d;
 });
 ```
+##### Scales
+```js
+//some representations may need to be scaled based on the data.
+var scale = d3.scale().linear()
+            .domain([100,1000])
+            .range([0,500]);
+scale(600) ; // outputs 250
+```
+
+##### Axis
+```js
+// creating axis using the values in the scale defined above
+var axis = d3.svg.axis()
+             .scale(scale);
+svg.append("g")
+   .call(axis);
+```
+##### Transition and Motion
+##### Interactivity
+##### Layout
+##### Geomapping and Projections
