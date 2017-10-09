@@ -24,8 +24,9 @@ Data Joins is one of the core functionalities of D3.
 ```js
 //select the svg element, 
 //select the non existant circles elements,
-//load data
-//bind data
+//bind data -- sees 5 values in array, 0 circles, 
+//          --so finally it means that we have a place to add 5-0 new circles
+//enter method to create and select the new elements with bound data
 //finally, create the circles with bound data
 d3.select("svg")
 .selectAll("circles")
