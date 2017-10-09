@@ -9,7 +9,7 @@ It is a data-visualization JS library that enables you to create simple charts a
 <tr><td>Short learning curve</td><td>Steeper learning curve</td></tr>
 <tr><td>Less customization</td><td>More customization available</td></tr>
 <tr><td>Limited capability</td><td>Extensive charts to pick from</td></tr>
-<tr><td>Limited applications created using Flash or JavaApplet</td><td>Used to create RIA;Works very well with Web standards technologies such as HTML5,CSS3,SVG and DOM</td></tr>
+<tr><td>Limited applications created using Flash or JavaApplet</td><td>Used to create RIA;Works very well with Web standards technologies such as HTML5,CSS3,JS,SVG and DOM</td></tr>
 <tr><td>Limitations as many of the chart's capabilities are encapsulated.</td><td>Flexibility; In D3.JS, developer has to only worry about the data and how the data needs to be represented is completely flexible.</td></tr>
 </table>
 
