@@ -35,6 +35,7 @@ d3.select("svg")
 .append("circle");
 
 //Dynamic sizing of the circles based on the particular object attribute
+// Don't have to redraw the elements and referring the attribute is also easy
 d3.select("circles")
 .attr("r",function(d){
 return d;
