@@ -1,7 +1,7 @@
 [Reference](https://www.youtube.com/watch?v=b9s7B7HYXhc&list=PLI_sHchSmdCCRq86X778ZpIlbOPCUF0MF)
 
 ### What is D3.JS?
-It is a data-visualization JS library that enables you to create simple charts as well as complex network diagrams to represent data visually.
+It is a data-visualization JS library that enables you to create simple charts as well as complex network diagrams to represent data visually. Data-driven-documents where data is provided by the user and the document refers to the web based document comprising anything that can be rendered by the browser such as HTML or SVG.
 
 ### How is it different from other Data-visualization libraries?
 <table>
