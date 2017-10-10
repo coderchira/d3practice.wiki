@@ -1,4 +1,3 @@
-[Reference](https://www.youtube.com/watch?v=b9s7B7HYXhc&list=PLI_sHchSmdCCRq86X778ZpIlbOPCUF0MF)
 
 ### What is D3.JS?
 It is a data-visualization JS library that enables you to create simple charts as well as complex network diagrams to represent data visually. Data-driven-documents where data is provided by the user and the document refers to the web based document comprising anything that can be rendered by the browser such as HTML or SVG.
@@ -14,6 +13,11 @@ It is a data-visualization JS library that enables you to create simple charts a
 2. Doesn't support old browsers.
 3. Doesn't work with bitmap tiles as provided by google maps. But works well with vectors - SVG or geoJSON data.
 4. Data needs to be shared at the client side as the d3 code will be executed on the client web browser and not the web server. So, if you don;t want to share data , you may not use D3.
+
+### History of web browsers and how it helped D3 to come into existance
+In 1996, the introduction of JS in web browsers by Netscape,brought a significant change in browsing - for browsers to do more than just enable clicks on static pages. It was due to JS, that D3 exists today.
+Visualization tools such as prefuse and flare were created by some great developers in 2006 but their limitation was that they needed browser plug-ins. So, there was a huge potential to be tapped by a visualization tool to work directly with the browsers without the need of a plug-in - this became more possible with the developments in web browsers.
+
 ### How is it different from other Data-visualization libraries?
 <table>
 <tr><td>Others</td><td>D3</td></tr>
@@ -24,52 +28,3 @@ It is a data-visualization JS library that enables you to create simple charts a
 <tr><td>Limitations as many of the chart's capabilities are encapsulated.</td><td>Flexibility; In D3.JS, developer has to only worry about the data and how the data needs to be represented is completely flexible.</td></tr>
 </table>
 
-### D3 Usage
-##### Data
-```js
-//JS Array
-var dataset = [3,5,10,15,25];
-```
-##### Data Joins
-Data Joins is one of the core functionalities of D3.
-```js
-//select the svg element, 
-//select the non existant circles elements,
-//bind data -- sees 5 values in array, 0 circles, 
-//          --so finally it means that we have a place to add 5-0 new circles
-//enter method to create and select the new elements with bound data
-//finally, create the circles with bound data
-d3.select("svg")
-.selectAll("circles")
-.data(dataset)
-.enter()
-.append("circle");
-
-//Dynamic sizing of the circles based on the particular object attribute
-// Don't have to redraw the elements and referring the attribute is also easy
-d3.select("circles")
-.attr("r",function(d){
-return d;
-});
-```
-##### Scales
-```js
-//some representations may need to be scaled based on the data.
-var scale = d3.scale().linear()
-            .domain([100,1000])
-            .range([0,500]);
-scale(600) ; // outputs 250
-```
-
-##### Axis
-```js
-// creating axis using the values in the scale defined above
-var axis = d3.svg.axis()
-             .scale(scale);
-svg.append("g")
-   .call(axis);
-```
-##### Transition and Motion
-##### Interactivity
-##### Layout
-##### Geomapping and Projections
