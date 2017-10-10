@@ -2,12 +2,18 @@
 
 ### What is D3.JS?
 It is a data-visualization JS library that enables you to create simple charts as well as complex network diagrams to represent data visually. Data-driven-documents where data is provided by the user and the document refers to the web based document comprising anything that can be rendered by the browser such as HTML or SVG.
-D3 helps in doing the following 4 things:
+
+###### D3 helps in doing the following 4 things:
 1. Loading data
 2. Binding data to web elements, creating new elements
 3. Transforming elements(this is the stage at which mapping happens) based on the assigned data and setting visual properties accordingly
 4. Transitioning elements based on user input
 
+###### Following are things that D3 is not suited for
+1. Not suited for exploratory data(from which some meaningful patterns can be discovered) visualization. For that, tools such has tableau and ggplot2 may help. D3 is best suited for explanatory data - such data which has already been discovered.This is constrained but focused where only important points are communicated.
+2. Doesn't support old browsers.
+3. Doesn't work with bitmap tiles as provided by google maps. But works well with vectors - SVG or geoJSON data.
+4. Data needs to be shared at the client side as the d3 code will be executed on the client web browser and not the web server. So, if you don;t want to share data , you may not use D3.
 ### How is it different from other Data-visualization libraries?
 <table>
 <tr><td>Others</td><td>D3</td></tr>
