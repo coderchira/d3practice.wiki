@@ -16,8 +16,9 @@ It is a data-visualization JS library that enables you to create simple charts a
 
 ### History of web browsers and how it helped D3 to come into existance
 In 1996, the introduction of JS in web browsers by Netscape,brought a significant change in browsing - for browsers to do more than just enable clicks on static pages. It was due to JS, that D3 exists today.
-Visualization tools such as prefuse and flare were created by some great developers in 2006 but their limitation was that they needed browser plug-ins. So, there was a huge potential to be tapped by a visualization tool to work directly with the browsers without the need of a plug-in - this became more possible with the developments in web browsers.
-
+Visualization tools such as prefuse and flare were created by Jeff Heer and co-developers in 2006 and in 2009 respectively, but their limitation was that they needed browser plug-ins. So, there was a huge potential to be tapped by a visualization tool to work directly with the browsers without the need of a plug-in - this became more possible with the developments in web browsers.
+By 2009, Jeff alongside Mike Bostock- his student at Stanford created Protovis, which simplified the process of creating data visualizations but still had some abstraction layer and was a difficult to debug and understand.
+Then came D3 finally in 2011, announced by Jeff, Mike and Vadim O; which worked directly on the web document.
 ### How is it different from other Data-visualization libraries?
 <table>
 <tr><td>Others</td><td>D3</td></tr>
